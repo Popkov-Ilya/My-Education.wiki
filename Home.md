@@ -1,1 +1,2 @@
-Ссылка на [Словарь](https://github.com/Popkov-Ilya/My-Education/wiki/%D0%A1%D0%BB%D0%BE%D0%B2%D0%B0%D1%80%D1%8C)
+* Ссылка на [Словарь](https://github.com/Popkov-Ilya/My-Education/wiki/%D0%A1%D0%BB%D0%BE%D0%B2%D0%B0%D1%80%D1%8C)
+* Ссылка на [Ссылки)](https://github.com/Popkov-Ilya/My-Education/wiki/%D0%A1%D1%81%D1%8B%D0%BB%D0%BA%D0%B8)
